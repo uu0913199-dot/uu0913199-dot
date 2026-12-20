@@ -1,5 +1,7 @@
 # Fast IC Socket — Open IC Test Socket CAD & Engineering Tools
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455169.svg)](https://doi.org/10.5281/zenodo.25455169)
+
 Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open/short continuity fixtures, and 4-wire Kelvin power sockets (`BGA`, `FCBGA`, `QFN`, `DFN`, `WSON`, `WLCSP`, `LGA`, `SOIC`, `TSSOP`, `QFP`, `TO-247-4L Kelvin`, `TOLL-8L`, `D2PAK-7L`, `LFPAK56`) — **Bao'an District, Shenzhen, Guangdong, China**.
 
 ## Open-Source Repositories & Downloads (No Login Required)
@@ -15,7 +17,7 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
 - **Interactive 3D Orbit Viewer & 54-Package CAD Library**: https://fasticsocket.com/footprints
 - **Online Calculators (Keep-Out, Force, RF Bandwidth, Kelvin Creepage, Warpage)**: https://fasticsocket.com/specs
 - **QFN-32 3-Plate CNC Sample & 0:54 Walkthrough Video**: https://fasticsocket.com/about#engineering-content · [Watch on YouTube](https://youtu.be/OJKU91BA8is)
-- **Technical Guides & Discussions**: [Dev.to](https://dev.to/fasticsocket) · [EEVblog PCB/EDA/CAD Thread](https://www.eevblog.com/forum/eda/open-3d-stepdxf-keep-out-library-(54-ic-test-socket-packages)-sanitized-qfn-3/) · [DigiKey TechForum](https://forum.digikey.com/t/what-zif-adapter-do-i-need/67135/3)
+- **Technical Guides & Discussions**: [Dev.to](https://dev.to/fasticsocket) · [Hashnode](https://fasticsocket.hashnode.dev) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25455169) · [EEVblog PCB/EDA/CAD Thread](https://www.eevblog.com/forum/eda/open-3d-stepdxf-keep-out-library-(54-ic-test-socket-packages)-sanitized-qfn-3/) · [DigiKey TechForum](https://forum.digikey.com/t/what-zif-adapter-do-i-need/67135/3)
 
 ## Contact
 - Engineering / POD Keep-Out Review: `sales@fasticsocket.com`
