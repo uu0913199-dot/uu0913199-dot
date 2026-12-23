@@ -1,6 +1,6 @@
 # Fast IC Socket — Open IC Test Socket CAD & Engineering Tools
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455169.svg)](https://doi.org/10.5281/zenodo.25455169)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455169.svg)](https://doi.org/10.5281/zenodo.25455169) [![PyPI](https://img.shields.io/pypi/v/ic-test-socket-engineering-tools.svg)](https://pypi.org/project/ic-test-socket-engineering-tools/)
 
 Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open/short continuity fixtures, and 4-wire Kelvin power sockets (`BGA`, `FCBGA`, `QFN`, `DFN`, `WSON`, `WLCSP`, `LGA`, `SOIC`, `TSSOP`, `QFP`, `TO-247-4L Kelvin`, `TOLL-8L`, `D2PAK-7L`, `LFPAK56`) — **Bao'an District, Shenzhen, Guangdong, China**.
 
