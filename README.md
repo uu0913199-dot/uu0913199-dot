@@ -6,6 +6,8 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
 
 ## Open-Source Repositories & Permanent Archives (No Login Required)
 
+- **KiCad 8/9/10 IC Test Socket Keep-Out Footprints & 3D STEP Models (MIT, `v1.0.0`)**
+  - Repo: [kicad-ic-test-socket-footprints](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints) · Release: [v1.0.0](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints/releases/tag/v1.0.0) (`54` `.kicad_mod` keep-outs + `4× NPTH` mounting holes + `54` bundled `.step` solids + KiCad 10.0.6 SVGs)
 - **54-Package 3D STEP (AP214) & 2D AutoCAD R12 DXF Keep-Out Library (MIT)** — listed in [`joanbono/awesome-kicad`](https://github.com/joanbono/awesome-kicad) (`#71` merged)
   - Repo: [ic-test-socket-3d-step-library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library) · Release: [v1.0.0](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library/releases/tag/v1.0.0) (`QFN-32` 3-Plate CNC Sample ZIP + Blank 2-Page FAI Checklist PDF + Capability PDF)
   - CERN Zenodo Archive (permanent DOI): [10.5281/zenodo.25455169](https://doi.org/10.5281/zenodo.25455169)
