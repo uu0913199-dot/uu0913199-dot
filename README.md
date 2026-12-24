@@ -34,7 +34,7 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
 
 ## Technical Articles, Launches & Community Links
 
-- **Engineering Blogs**: [Hashnode (8 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (18 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
+- **Engineering Blogs**: [Hashnode (9 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (19 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
 - **Launches & Hardware Hubs**: [Hackster.io Project Showcase](https://www.hackster.io/fasticsocket/open-54-package-ic-test-socket-3d-step-2d-dxf-cad-library-91d3a7) · [Peerlist](https://peerlist.io/fasticsocket) · [Product Hunt Launch](https://www.producthunt.com/products/fast-ic-socket-open-cad?launch=fast-ic-socket-open-cad)
 - **Engineering Forum Thread**: [EEVblog PCB/EDA/CAD](https://www.eevblog.com/forum/eda/open-3d-stepdxf-keep-out-library-(54-ic-test-socket-packages)-sanitized-qfn-3/)
 
