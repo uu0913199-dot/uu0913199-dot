@@ -29,10 +29,11 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
   5. [WSON vs. DFN vs. QFN Cavity Fit Short (0:37)](https://youtube.com/shorts/azFSzBKUjEE)
   6. [Stop Bending Gull-Wing IC Leads Short (0:37)](https://youtube.com/shorts/G2I0f0Ezgnc)
   7. [TO-247-3L vs. TO-247-4L Kelvin Short (0:37)](https://youtube.com/shorts/zc86VzN5YGk)
+  8. [PEEK vs. Torlon vs. Ultem Burn-In Short (0:38)](https://youtube.com/shorts/7QXrqeWCRwQ)
 
 ## Technical Articles, Launches & Community Links
 
-- **Engineering Blogs**: [Hashnode (6 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (16 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
+- **Engineering Blogs**: [Hashnode (7 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (17 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
 - **Launches & Hardware Hubs**: [Hackster.io Project Showcase](https://www.hackster.io/fasticsocket/open-54-package-ic-test-socket-3d-step-2d-dxf-cad-library-91d3a7) · [Peerlist](https://peerlist.io/fasticsocket) · [Product Hunt Launch](https://www.producthunt.com/products/fast-ic-socket-open-cad?launch=fast-ic-socket-open-cad)
 - **Engineering Forum Thread**: [EEVblog PCB/EDA/CAD](https://www.eevblog.com/forum/eda/open-3d-stepdxf-keep-out-library-(54-ic-test-socket-packages)-sanitized-qfn-3/)
 
