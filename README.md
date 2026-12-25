@@ -6,15 +6,15 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
 
 ## Open-Source Repositories & Permanent Archives (No Login Required)
 
-- **KiCad 8/9/10 IC Test Socket Keep-Out Footprints & 3D STEP Models (MIT, `v1.0.0`)**
-  - Repo: [kicad-ic-test-socket-footprints](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints) · Release: [v1.0.0](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints/releases/tag/v1.0.0) (`54` `.kicad_mod` keep-outs + `4× NPTH` mounting holes + `54` bundled `.step` solids + KiCad 10.0.6 SVGs)
+- **KiCad 8/9/10 IC Test Socket Keep-Out Footprints, 3D STEP & 1-Click PCM Repository (MIT, `v1.1.0`)**
+  - Repo: [kicad-ic-test-socket-footprints](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints) · Release: [v1.1.0](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints/releases/tag/v1.1.0) (`54` `.kicad_mod` keep-outs + `4× NPTH` mounting holes + `54` bundled `.step` solids + 1-click KiCad PCM `repository.json`)
 - **54-Package 3D STEP (AP214) & 2D AutoCAD R12 DXF Keep-Out Library (MIT)** — listed in [`joanbono/awesome-kicad`](https://github.com/joanbono/awesome-kicad) (`#71` merged)
   - Repo: [ic-test-socket-3d-step-library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library) · Release: [v1.0.0](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library/releases/tag/v1.0.0) (`QFN-32` 3-Plate CNC Sample ZIP + Blank 2-Page FAI Checklist PDF + Capability PDF)
   - CERN Zenodo Archive (`v1.1.0`, permanent DOI — 3 MIT ZIPs: 54 STEP/DXF + 54 KiCad 8/9/10 + 6 Python CLIs): [10.5281/zenodo.25623467](https://doi.org/10.5281/zenodo.25623467) · Concept DOI: [10.5281/zenodo.25455168](https://doi.org/10.5281/zenodo.25455168)
   - Internet Archive Mirror (`archive.org`): [fast-ic-socket-54pkg-cad-dataset-v1.0.0](https://archive.org/details/fast-ic-socket-54pkg-cad-dataset-v1.0.0)
-- **Zero-Dependency Python CLI Calculators (MIT, PyPI `v1.5.0`)**
-  - Install: `pip install ic-test-socket-engineering-tools` (`socket-force-estimator`, `fcbga-warpage-calc`, `pcb-keepout-rfq`, `soic-cavity-matcher`, `burnin-polymer-selector`, `kelvin-creepage-sizer`)
-  - PyPI: [ic-test-socket-engineering-tools](https://pypi.org/project/ic-test-socket-engineering-tools/) · Repo: [ic-test-socket-engineering-tools](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools) · Release: [v1.5.0](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools/releases/tag/v1.5.0)
+- **Zero-Dependency Python CLI Calculators (MIT, PyPI `v1.6.0`, 7 CLIs)**
+  - Install: `pip install ic-test-socket-engineering-tools` (`socket-force-estimator`, `fcbga-warpage-calc`, `pcb-keepout-rfq`, `soic-cavity-matcher`, `burnin-polymer-selector`, `kelvin-creepage-sizer`, `rf-socket-bandwidth-calc`)
+  - PyPI: [ic-test-socket-engineering-tools](https://pypi.org/project/ic-test-socket-engineering-tools/) · Repo: [ic-test-socket-engineering-tools](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools) · Release: [v1.6.0](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools/releases/tag/v1.6.0)
 
 ## Interactive Web Tools & Video Walkthroughs
 
@@ -37,7 +37,7 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
 
 ## Technical Articles, Launches & Community Links
 
-- **Engineering Blogs**: [Hashnode (20 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (34 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
+- **Engineering Blogs**: [Hashnode (21 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (35 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
 - **Launches & Hardware Hubs**: [Hackster.io Project Showcase](https://www.hackster.io/fasticsocket/open-54-package-ic-test-socket-3d-step-2d-dxf-cad-library-91d3a7) · [Peerlist (3 projects)](https://peerlist.io/fasticsocket) · [Product Hunt Launch](https://www.producthunt.com/products/fast-ic-socket-open-cad?launch=fast-ic-socket-open-cad)
 - **Engineering Forum Threads**: [KiCad.info Forum (3D Models)](https://forum.kicad.info/t/open-mit-library-54-parametric-ic-test-socket-3d-step-ap214-dxf-keep-out-models/72936) · [EEVblog PCB/EDA/CAD](https://www.eevblog.com/forum/eda/open-3d-stepdxf-keep-out-library-(54-ic-test-socket-packages)-sanitized-qfn-3/)
 
