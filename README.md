@@ -31,6 +31,7 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
   7. [TO-247-3L vs. TO-247-4L Kelvin Short (0:37)](https://youtube.com/shorts/zc86VzN5YGk)
   8. [PEEK vs. Torlon vs. Ultem Burn-In Short (0:38)](https://youtube.com/shorts/7QXrqeWCRwQ)
   9. [TOLL-8L vs. D2PAK-7L vs. LFPAK56 SMD Power Short (0:37)](https://youtube.com/shorts/kB4iXiEx77s)
+  10. [QFN vs. LGA vs. WLCSP Leadless Checks Short (0:37)](https://youtube.com/shorts/M3AAj7y7FVE)
 
 ## Technical Articles, Launches & Community Links
 
