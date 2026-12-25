@@ -1,6 +1,6 @@
 # Fast IC Socket — Open IC Test Socket CAD & Engineering Tools
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455169.svg)](https://doi.org/10.5281/zenodo.25455169) [![PyPI](https://img.shields.io/pypi/v/ic-test-socket-engineering-tools.svg)](https://pypi.org/project/ic-test-socket-engineering-tools/) [![awesome-kicad](https://img.shields.io/badge/awesome--kicad-merged-brightgreen)](https://github.com/joanbono/awesome-kicad/pull/71)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25623467.svg)](https://doi.org/10.5281/zenodo.25623467) [![PyPI](https://img.shields.io/pypi/v/ic-test-socket-engineering-tools.svg)](https://pypi.org/project/ic-test-socket-engineering-tools/) [![awesome-kicad](https://img.shields.io/badge/awesome--kicad-merged-brightgreen)](https://github.com/joanbono/awesome-kicad/pull/71)
 
 Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open/short continuity fixtures, and 4-wire Kelvin power sockets (`BGA`, `FCBGA`, `QFN`, `DFN`, `WSON`, `WLCSP`, `LGA`, `SOIC`, `TSSOP`, `QFP`, `TO-247-4L Kelvin`, `TOLL-8L`, `D2PAK-7L`, `LFPAK56`) — **Bao'an District, Shenzhen, Guangdong, China**.
 
@@ -10,7 +10,7 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
   - Repo: [kicad-ic-test-socket-footprints](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints) · Release: [v1.0.0](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints/releases/tag/v1.0.0) (`54` `.kicad_mod` keep-outs + `4× NPTH` mounting holes + `54` bundled `.step` solids + KiCad 10.0.6 SVGs)
 - **54-Package 3D STEP (AP214) & 2D AutoCAD R12 DXF Keep-Out Library (MIT)** — listed in [`joanbono/awesome-kicad`](https://github.com/joanbono/awesome-kicad) (`#71` merged)
   - Repo: [ic-test-socket-3d-step-library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library) · Release: [v1.0.0](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library/releases/tag/v1.0.0) (`QFN-32` 3-Plate CNC Sample ZIP + Blank 2-Page FAI Checklist PDF + Capability PDF)
-  - CERN Zenodo Archive (permanent DOI): [10.5281/zenodo.25455169](https://doi.org/10.5281/zenodo.25455169)
+  - CERN Zenodo Archive (`v1.1.0`, permanent DOI — 3 MIT ZIPs: 54 STEP/DXF + 54 KiCad 8/9/10 + 6 Python CLIs): [10.5281/zenodo.25623467](https://doi.org/10.5281/zenodo.25623467) · Concept DOI: [10.5281/zenodo.25455168](https://doi.org/10.5281/zenodo.25455168)
   - Internet Archive Mirror (`archive.org`): [fast-ic-socket-54pkg-cad-dataset-v1.0.0](https://archive.org/details/fast-ic-socket-54pkg-cad-dataset-v1.0.0)
 - **Zero-Dependency Python CLI Calculators (MIT, PyPI `v1.5.0`)**
   - Install: `pip install ic-test-socket-engineering-tools` (`socket-force-estimator`, `fcbga-warpage-calc`, `pcb-keepout-rfq`, `soic-cavity-matcher`, `burnin-polymer-selector`, `kelvin-creepage-sizer`)
@@ -37,7 +37,7 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
 
 ## Technical Articles, Launches & Community Links
 
-- **Engineering Blogs**: [Hashnode (19 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (33 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
+- **Engineering Blogs**: [Hashnode (20 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (34 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
 - **Launches & Hardware Hubs**: [Hackster.io Project Showcase](https://www.hackster.io/fasticsocket/open-54-package-ic-test-socket-3d-step-2d-dxf-cad-library-91d3a7) · [Peerlist (3 projects)](https://peerlist.io/fasticsocket) · [Product Hunt Launch](https://www.producthunt.com/products/fast-ic-socket-open-cad?launch=fast-ic-socket-open-cad)
 - **Engineering Forum Thread**: [EEVblog PCB/EDA/CAD](https://www.eevblog.com/forum/eda/open-3d-stepdxf-keep-out-library-(54-ic-test-socket-packages)-sanitized-qfn-3/)
 
