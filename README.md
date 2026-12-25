@@ -32,10 +32,11 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
   8. [PEEK vs. Torlon vs. Ultem Burn-In Short (0:38)](https://youtube.com/shorts/7QXrqeWCRwQ)
   9. [TOLL-8L vs. D2PAK-7L vs. LFPAK56 SMD Power Short (0:37)](https://youtube.com/shorts/kB4iXiEx77s)
   10. [QFN vs. LGA vs. WLCSP Leadless Checks Short (0:37)](https://youtube.com/shorts/M3AAj7y7FVE)
+  11. [Drop-In Second-Source vs. PCB Respin Short (0:37)](https://youtube.com/shorts/rL-1MhpHezE)
 
 ## Technical Articles, Launches & Community Links
 
-- **Engineering Blogs**: [Hashnode (11 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (21 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
+- **Engineering Blogs**: [Hashnode (12 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (22 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
 - **Launches & Hardware Hubs**: [Hackster.io Project Showcase](https://www.hackster.io/fasticsocket/open-54-package-ic-test-socket-3d-step-2d-dxf-cad-library-91d3a7) · [Peerlist](https://peerlist.io/fasticsocket) · [Product Hunt Launch](https://www.producthunt.com/products/fast-ic-socket-open-cad?launch=fast-ic-socket-open-cad)
 - **Engineering Forum Thread**: [EEVblog PCB/EDA/CAD](https://www.eevblog.com/forum/eda/open-3d-stepdxf-keep-out-library-(54-ic-test-socket-packages)-sanitized-qfn-3/)
 
