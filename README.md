@@ -12,9 +12,9 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
   - Repo: [ic-test-socket-3d-step-library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library) · Release: [v1.0.0](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library/releases/tag/v1.0.0) (`QFN-32` 3-Plate CNC Sample ZIP + Blank 2-Page FAI Checklist PDF + Capability PDF)
   - CERN Zenodo Archive (permanent DOI): [10.5281/zenodo.25455169](https://doi.org/10.5281/zenodo.25455169)
   - Internet Archive Mirror (`archive.org`): [fast-ic-socket-54pkg-cad-dataset-v1.0.0](https://archive.org/details/fast-ic-socket-54pkg-cad-dataset-v1.0.0)
-- **Zero-Dependency Python CLI Calculators (MIT, PyPI `v1.3.0`)**
-  - Install: `pip install ic-test-socket-engineering-tools` (`socket-force-estimator`, `fcbga-warpage-calc`, `pcb-keepout-rfq`, `soic-cavity-matcher`)
-  - PyPI: [ic-test-socket-engineering-tools](https://pypi.org/project/ic-test-socket-engineering-tools/) · Repo: [ic-test-socket-engineering-tools](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools) · Release: [v1.3.0](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools/releases/tag/v1.3.0)
+- **Zero-Dependency Python CLI Calculators (MIT, PyPI `v1.4.0`)**
+  - Install: `pip install ic-test-socket-engineering-tools` (`socket-force-estimator`, `fcbga-warpage-calc`, `pcb-keepout-rfq`, `soic-cavity-matcher`, `burnin-polymer-selector`)
+  - PyPI: [ic-test-socket-engineering-tools](https://pypi.org/project/ic-test-socket-engineering-tools/) · Repo: [ic-test-socket-engineering-tools](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools) · Release: [v1.4.0](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools/releases/tag/v1.4.0)
 
 ## Interactive Web Tools & Video Walkthroughs
 
@@ -35,7 +35,7 @@ Custom CNC-machined IC test sockets, burn-in/HTOL sockets, room-temperature open
 
 ## Technical Articles, Launches & Community Links
 
-- **Engineering Blogs**: [Hashnode (9 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (19 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
+- **Engineering Blogs**: [Hashnode (10 guides)](https://fasticsocket.hashnode.dev) · [Dev.to (20 posts)](https://dev.to/fasticsocket) · [Medium (6 stories)](https://medium.com/@fasticsocket-eng)
 - **Launches & Hardware Hubs**: [Hackster.io Project Showcase](https://www.hackster.io/fasticsocket/open-54-package-ic-test-socket-3d-step-2d-dxf-cad-library-91d3a7) · [Peerlist](https://peerlist.io/fasticsocket) · [Product Hunt Launch](https://www.producthunt.com/products/fast-ic-socket-open-cad?launch=fast-ic-socket-open-cad)
 - **Engineering Forum Thread**: [EEVblog PCB/EDA/CAD](https://www.eevblog.com/forum/eda/open-3d-stepdxf-keep-out-library-(54-ic-test-socket-packages)-sanitized-qfn-3/)
 
